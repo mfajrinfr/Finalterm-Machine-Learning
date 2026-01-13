@@ -1,0 +1,12 @@
+# Dataset
+dataset uas/
+
+# Model hasil training
+Tugas 1/best_model.pth
+Tugas 2/best_regression_model.pth
+
+# File submission / output
+Tugas 1/submission.csv
+
+# Notebook yang tidak ingin dipush
+Tugas 1/midterm_transaction_data.ipynb
